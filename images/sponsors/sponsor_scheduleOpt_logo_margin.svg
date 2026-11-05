@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="116px" height="115px" viewBox="0 0 116 115" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>logo_margin</title>
+    <g id="logo_margin" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#0E3E7E" x="0" y="0" width="116" height="115"></rect>
+        <rect id="Rectangle" fill="#FFFFFF" x="50" y="9" width="3" height="3"></rect>
+        <rect id="Rectangle" fill="#FFFFFF" x="9" y="51" width="3" height="3"></rect>
+        <rect id="Rectangle" fill="#FFFFFF" x="9" y="62" width="3" height="3"></rect>
+        <rect id="Rectangle" fill="#FFFFFF" x="50" y="102" width="3" height="3"></rect>
+        <rect id="Rectangle" fill="#FFFFFF" x="61" y="102" width="3" height="3"></rect>
+        <rect id="Rectangle" fill="#FFFFFF" x="102" y="51" width="3" height="3"></rect>
+        <rect id="Rectangle" fill="#FFFFFF" x="102" y="62" width="3" height="3"></rect>
+        <rect id="Rectangle" fill="#FFFFFF" x="61" y="9" width="3" height="3"></rect>
+        <circle id="Oval" stroke="#FFFFFF" stroke-width="3" cx="57.5" cy="57.5" r="41"></circle>
+        <text id="Sc" font-family="Arial-BoldMT, Arial" font-size="48" font-weight="bold" fill="#FFFFFF">
+            <tspan x="28" y="74">Sc</tspan>
+        </text>
+    </g>
+</svg>
